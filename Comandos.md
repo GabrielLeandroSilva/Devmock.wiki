@@ -1,1 +1,28 @@
-Comandos
+# Comandos
+
+Paleta: `Ctrl+Shift+P` → `DevMock: …`
+
+| Comando | O que faz |
+|---|---|
+| Initialize Project | Cria `.devmock/` versionável no projeto |
+| New Schema… / Edit Schema… | Studio: edita campos, preview com seed, salva (rename troca o arquivo) |
+| Create API… | From scratch, Import OpenAPI ou Detect (em breve) |
+| Import OpenAPI… | Gera Schemas de `openapi.yaml/json` (avisa lacunas, não sobrescreve sem confirmar) |
+| Generate / Save Fake Data… | Preview em aba ou salva em `docs/examples/` (determinístico por seed) |
+| Start / Stop Mock Server | Sobe/derruba `:4010`; Stop mostra o request log |
+| Switch Scenario… | Default, Empty, 401/403/500/429, Slow — sem restart |
+| Export Contract… | OpenAPI JSON+YAML, JSON Schema, `types.ts`, Markdown (avisa stale) |
+| Validate Real API… | Compara a API real com o contrato (Compatible/Warning/Breaking) |
+| Show Request Log | Método, rota, status, ms e cenário |
+| Refresh View | Recarrega a Tree |
+
+## CLI equivalente
+
+```bash
+devmock init [dir]                                            # cria .devmock/
+devmock start [dir]                                           # sobe :4010
+devmock generate <schema> [dir] [--records N] [--seed S] [--out arq]
+devmock export [dir]                                          # 5 artefatos + hashes
+devmock import <arquivo> [dir] [--force]                      # OpenAPI → schemas/
+devmock validate <baseUrl> [dir]                              # exit 1 com breaking
+```
