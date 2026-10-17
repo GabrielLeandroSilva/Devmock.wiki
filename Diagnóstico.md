@@ -13,4 +13,4 @@ Problemas clássicos e a saída de cada um:
 | Muitos `500` aleatórios nas respostas | `errorRate` > 0 em `config.json` | Zere `errorRate` (0–100) para voltar ao comportamento normal |
 | `balance` string na API real | Backend fora do contrato | Breaking — corrija o backend ou o Schema e reexporte |
 
-Nada aqui resolveu? Abra uma [issue](https://github.com/GabrielLeandroSilva/Devmock/issues) com os passos.
+Nada aqui resolveu? Veja [[Correções]] (bugs já corrigidos por versão) ou abra uma [issue](https://github.com/GabrielLeandroSilva/Devmock/issues) com os passos.

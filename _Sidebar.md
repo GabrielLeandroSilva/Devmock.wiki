@@ -6,3 +6,5 @@
 - [[Fluxo de trabalho]]
 - [[Diagnóstico]]
 - [[Versões]]
+- [[Correções]]
+- [[Roadmap]]
