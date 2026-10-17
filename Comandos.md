@@ -10,10 +10,10 @@ Paleta: `Ctrl+Shift+P` → `DevMock: …`
 | Import OpenAPI… | Gera Schemas de `openapi.yaml/json` (avisa lacunas, não sobrescreve sem confirmar) |
 | Generate / Save Fake Data… | Preview em aba ou salva em `docs/examples/` (determinístico por seed) |
 | Start / Stop Mock Server | Sobe/derruba `:4010`; Stop mostra o request log |
-| Switch Scenario… | Default, Empty, 401/403/500/429, Slow — sem restart |
-| Export Contract… | OpenAPI JSON+YAML, JSON Schema, `types.ts`, Markdown (avisa stale) |
+| Switch Scenario… | 7 cenários: Default, Empty, 401, **403**, 429, 500, Slow — sem restart |
+| Export Contract… | OpenAPI JSON+YAML, JSON Schema, `types.ts`, Markdown (avisa stale por artefato) |
 | Validate Real API… | Compara a API real com o contrato (Compatible/Warning/Breaking) |
-| Show Request Log | Método, rota, status, ms e cenário |
+| Show Request Log | Método, rota, status, ms, cenário e bodies (request/response, truncados em 1KB) |
 | Refresh View | Recarrega a Tree |
 
 ## CLI equivalente
