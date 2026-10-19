@@ -18,4 +18,7 @@ O que está **planejado** para as próximas versões. Itens **sem data** e sujei
 - Mais padrões de detecção (frameworks, clientes HTTP variados)
 - Enriquecer relatórios de validação do contrato
 
+## Infra
+- **Mínimo Node 24** (futuro) — hoje o build/CLI exige Node ≥ 22; sem data para subir o mínimo.
+
 > Tem uma sugestão? Abra uma [issue](https://github.com/GabrielLeandroSilva/Devmock/issues) ou comente. Já publicado: [[Versões]] · Correções: [[Correções]].
