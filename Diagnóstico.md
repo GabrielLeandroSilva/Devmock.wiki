@@ -12,5 +12,6 @@ Problemas clássicos e a saída de cada um:
 | Export acusa stale | Algum artefato não está sincronizado com o Schema | Reexporte **Tudo** — o stale é por artefato (export parcial não sincroniza os demais) |
 | Muitos `500` aleatórios nas respostas | `errorRate` > 0 em `config.json` | Zere `errorRate` (0–100) para voltar ao comportamento normal |
 | `balance` string na API real | Backend fora do contrato | Breaking — corrija o backend ou o Schema e reexporte |
+| Preciso forçar um cenário só numa chamada | — | Use `?scenario=Empty` ou header `X-Mock-Scenario: Forbidden`; a requisição vence o cenário ativo |
 
 Nada aqui resolveu? Veja [[Correções]] (bugs já corrigidos por versão) ou abra uma [issue](https://github.com/GabrielLeandroSilva/Devmock/issues) com os passos.

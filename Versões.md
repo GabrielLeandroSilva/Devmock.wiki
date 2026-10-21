@@ -4,6 +4,7 @@ A extension versiona independente do monorepo (`package.json` dela manda).
 
 | Extension | Destaques |
 |---|---|
+| **1.3.0** | Cenário por requisição (`?scenario=` / `X-Mock-Scenario`), Detect ampliado (clientes, config-object, `fetch` com método), cobertura do CLI no CI |
 | **1.2.0** | Tree UX (editar `errorRate`, cenário no Schema/Endpoints, abrir GET no navegador, Start/Stop), Detect from project, HTML docs (6 artefatos) |
 | **1.1.1** | Patch: Stop do Mock Server rápido (<1s) |
 | **1.1.0** | Cenários completos (403/429 na UI), `errorRate` determinístico, request log com body, stale por artefato, CLI grava hashes |

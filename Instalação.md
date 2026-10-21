@@ -6,7 +6,7 @@
 2. Ou direto: [DevMock na Marketplace](https://marketplace.visualstudio.com/items?itemName=devmock.devmock-vscode).
 3. Recarregue a janela. A DevMock aparece na Activity Bar.
 
-Requisito: VS Code `^1.90.0`. Sem telemetria; 100% local.
+Requisito: VS Code `^1.101.0`. Sem telemetria; 100% local.
 
 ## Via VSIX (versão específica)
 

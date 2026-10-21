@@ -17,6 +17,11 @@ Paleta: `Ctrl+Shift+P` → `DevMock: …`
 | Show Request Log | Método, rota, status, ms, cenário e bodies (request/response, truncados em 1KB) |
 | Refresh View | Recarrega a Tree |
 
+### Cenário por requisição
+
+Force um cenário só naquela chamada: `GET /users?scenario=Empty` ou header `X-Mock-Scenario: Forbidden`.
+Precedência: **request (query/header) > cenário ativo > Default**; cenário desconhecido cai no ativo (nunca quebra).
+
 ## CLI equivalente
 
 ```bash
