@@ -16,6 +16,12 @@ Paleta: `Ctrl+Shift+P` → `DevMock: …`
 | Validate Real API… | Compara a API real com o contrato (Compatible/Warning/Breaking) |
 | Show Request Log | Método, rota, status, ms, cenário e bodies (request/response, truncados em 1KB) |
 | Refresh View | Recarrega a Tree |
+| Ações (header da Tree) | QuickPick com os comandos, conforme o estado (sem projeto, sem Schema, parado/rodando); New Schema vive aqui |
+
+### Cenário por clique
+
+Clique num cenário na Tree → escolha um ou mais Schemas → o cenário é aplicado no `GET` de coleção de cada um, sem restart.
+A Tree mostra `✓` e `N schema(s)` para o cenário ativo.
 
 ### Cenário por requisição
 

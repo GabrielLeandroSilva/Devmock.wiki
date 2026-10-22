@@ -12,9 +12,9 @@ O que está **planejado** para as próximas versões. Itens **sem data** e sujei
 - **Detect ampliado** — clientes `http/ky/got/request`, config-object (`axios({url,method})`), `fetch` com método e base em template
 - **Qualidade** — Tree com builder puro testado e cobertura do CLI medida (c8) no CI
 
-## v1.4.0 (planejado)
-- **Ações na Tree** — um botão no header concentra os comandos da extensão; New Schema sai do header e Refresh/Start/Stop ficam
-- **Cenário por clique** — clique num cenário e escolha um ou mais Schemas para aplicá-lo (no `GET` de coleção)
+## Entregue na 1.4.0
+- **Ações na Tree** — botão no header concentra os comandos (agrupados e sensíveis ao estado); New Schema saiu do header; Refresh e Start/Stop ficaram
+- **Cenário por clique** — clique num cenário e escolha um ou mais Schemas; aplica no `GET` de coleção, sem restart, com `✓` e `N schema(s)` na Tree
 
 ## Depois (ideias)
 - Mais padrões de detecção (ex.: Nest/graphql)
