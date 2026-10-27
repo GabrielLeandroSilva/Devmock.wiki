@@ -16,6 +16,11 @@ O que está **planejado** para as próximas versões. Itens **sem data** e sujei
 - **Ações na Tree** — botão no header concentra os comandos (agrupados e sensíveis ao estado); New Schema saiu do header; Refresh e Start/Stop ficaram
 - **Cenário por clique** — clique num cenário e escolha um ou mais Schemas; aplica no `GET` de coleção, sem restart, com `✓` e `N schema(s)` na Tree
 
+## v1.5.0 (planejado)
+- **Rotas por Schema** — mapa completo (method/path/kind), com paths como `/v1/users` e ações fora do CRUD (`POST /auth/login`)
+- **POST/PATCH/DELETE na Tree** — menu com cenário e cURL; browser só no GET
+- **Semântica** — PUT substitui, PATCH faz merge, JSON inválido → 400 e `DELETE` de coleção → 405
+
 ## Depois (ideias)
 - Mais padrões de detecção (ex.: Nest/graphql)
 - Enriquecer relatórios de validação do contrato
