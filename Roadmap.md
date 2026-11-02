@@ -16,10 +16,11 @@ O que está **planejado** para as próximas versões. Itens **sem data** e sujei
 - **Ações na Tree** — botão no header concentra os comandos (agrupados e sensíveis ao estado); New Schema saiu do header; Refresh e Start/Stop ficaram
 - **Cenário por clique** — clique num cenário e escolha um ou mais Schemas; aplica no `GET` de coleção, sem restart, com `✓` e `N schema(s)` na Tree
 
-## v1.5.0 (planejado)
-- **Rotas por Schema** — mapa completo (method/path/kind), com paths como `/v1/users` e ações fora do CRUD (`POST /auth/login`)
-- **POST/PATCH/DELETE na Tree** — menu com cenário e cURL; browser só no GET
-- **Semântica** — PUT substitui, PATCH faz merge, JSON inválido → 400 e `DELETE` de coleção → 405
+## Entregue na 1.5.0
+- **Rotas por Schema** — mapa completo (`method`/`path`/`kind`), com paths como `/v1/users` e ações fora do CRUD (`POST /auth/login`); ausente = CRUD padrão
+- **Router e semântica** — `:param`, estático vence param, rotas aninhadas; PUT substitui, PATCH faz merge, JSON inválido → 400, `DELETE` de coleção → 405 com `Allow`, POST 201 com `Location`
+- **Tree e Studio por rota** — POST/PUT/PATCH/DELETE/custom com cenário/cURL/browser; editor de rotas no Studio
+- **Export e validate por rota** — OpenAPI/MD/HTML com `summary`/resposta custom; `validate` usa a rota `kind: list` e pula com aviso quando não há list
 
 ## Depois (ideias)
 - Mais padrões de detecção (ex.: Nest/graphql)
